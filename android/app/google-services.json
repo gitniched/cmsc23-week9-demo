@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "73621046042",
+    "project_id": "niel-week8-demo",
+    "storage_bucket": "niel-week8-demo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:73621046042:android:9f1794143ec1e9c039a2a3",
+        "android_client_info": {
+          "package_name": "com.example.cmsc23"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfI0z6ACIiN_8i7ISWCb5b-jI1HYbIdF0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
